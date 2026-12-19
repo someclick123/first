@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Khối gỗ vàng ấm">
+  <!-- Soft contact shadow -->
+  <ellipse cx="40" cy="72" rx="26" ry="5" fill="#4A3B32" opacity="0.14"/>
+
+  <!-- Top face (sunny light yellow) -->
+  <path d="M40 10 L66 22 L40 34 L14 22 Z" fill="#FDE68A" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Left front face (warm accent yellow) -->
+  <path d="M14 22 L40 34 L40 68 L14 56 Z" fill="#FBBF24" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Right side face (golden amber) -->
+  <path d="M40 34 L66 22 L66 56 L40 68 Z" fill="#D97706" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round"/>
+
+  <!-- Top specular highlight -->
+  <path d="M22 22 L40 14 L56 21" fill="none" stroke="#FFFDF7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+
+  <!-- Soft circular emblem on top face (non-color distinction vs blue cube) -->
+  <ellipse cx="40" cy="22" rx="7" ry="3.5" fill="#FFFDF7" opacity="0.65"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" width="140" height="120" role="img" aria-label="Xoay dọc máy để nhìn rõ hơn">
+  <!-- Ghost landscape phone outline (starting position) -->
+  <rect x="20" y="54" width="66" height="42" rx="9" fill="#E0F2FE" stroke="#64748B" stroke-width="3" stroke-dasharray="5 4"/>
+  <circle cx="28" cy="75" r="2.6" fill="#64748B"/>
+
+  <!-- Target portrait phone (vertical) -->
+  <g transform="translate(64, 16)">
+    <rect x="0" y="0" width="48" height="80" rx="11" fill="#FFFFFF" stroke="#4A3B32" stroke-width="3.6"/>
+    <!-- Screen area -->
+    <rect x="6" y="10" width="36" height="56" rx="5" fill="#E0F2FE" stroke="#1D6FA5" stroke-width="2"/>
+    <!-- Cute happy star on screen -->
+    <path d="M24 27 L27 33 L33.5 34 L28.8 38.5 L29.9 45 L24 41.8 L18.1 45 L19.2 38.5 L14.5 34 L21 33 Z" fill="#FBBF24" stroke="#4A3B32" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Top speaker bar & home pill -->
+    <line x1="19" y1="5.5" x2="29" y2="5.5" stroke="#64748B" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="18" y1="73" x2="30" y2="73" stroke="#4A3B32" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Curved rotation arrow from landscape to portrait -->
+  <path d="M30 45 C30 24, 44 16, 56 16" fill="none" stroke="#1D6FA5" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M48 9 L58 16 L49 24" fill="none" stroke="#1D6FA5" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

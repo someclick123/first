@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240" role="img" aria-label="Sơ đồ tách gộp số">
+  <!-- Connecting branches from Whole (top) to Left & Right Parts -->
+  <g stroke="#64748B" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M118 86 L74 146"/>
+    <path d="M162 86 L206 146"/>
+  </g>
+
+  <!-- Soft subtle shadows -->
+  <circle cx="140" cy="60" r="46" fill="#4A3B32" opacity="0.08"/>
+  <circle cx="62" cy="180" r="42" fill="#4A3B32" opacity="0.08"/>
+  <circle cx="218" cy="180" r="42" fill="#4A3B32" opacity="0.08"/>
+
+  <!-- Whole node (top) -->
+  <circle cx="140" cy="56" r="44" fill="#FFFFFF" stroke="#1D6FA5" stroke-width="4.5"/>
+  <circle cx="140" cy="56" r="37" fill="none" stroke="#E0F2FE" stroke-width="3"/>
+
+  <!-- Left Part node -->
+  <circle cx="62" cy="176" r="40" fill="#FFFFFF" stroke="#64748B" stroke-width="4"/>
+
+  <!-- Right Part node -->
+  <circle cx="218" cy="176" r="40" fill="#FFFFFF" stroke="#64748B" stroke-width="4"/>
+</svg>

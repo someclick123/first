@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Quả táo đỏ">
+  <!-- Soft ground shadow -->
+  <ellipse cx="48" cy="86" rx="26" ry="6" fill="#4A3B32" opacity="0.13"/>
+
+  <!-- Wooden stem -->
+  <path d="M48 26 C47 18, 49 12, 54 9" fill="none" stroke="#6D4C41" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Fresh green leaf -->
+  <path d="M51 20 C59 10, 73 11, 74 20 C75 27, 62 30, 52 24 Z" fill="#2E9E6B" stroke="#4A3B32" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M54 22 Q63 18 70 19" fill="none" stroke="#86D993" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Plump red apple body -->
+  <path d="M48 29 C38 22, 18 24, 16 46 C14 68, 28 84, 42 82 C45.5 81.5, 47 79.8, 48 79.8 C49 79.8, 50.5 81.5, 54 82 C68 84, 82 68, 80 46 C78 24, 58 22, 48 29 Z" fill="#E05252" stroke="#4A3B32" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Soft lower shading -->
+  <path d="M22 60 C27 74, 40 80, 53 79 C66 78, 76 66, 77 52 C74 67, 61 75, 47 74 C36 73, 27 68, 22 60 Z" fill="#B83B3B" opacity="0.32"/>
+
+  <!-- Soft specular highlight -->
+  <path d="M28 38 C25 43, 25 50, 27 55" fill="none" stroke="#FF9B9B" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="33" cy="33" r="3" fill="#FFD6D6"/>
+</svg>

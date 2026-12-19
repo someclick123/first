@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Linh vật Pikachu">
+  <defs>
+    <style>
+      .outline { stroke: #3B2E26; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-thin { stroke: #3B2E26; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Soft ground shadow -->
+  <ellipse cx="120" cy="222" rx="64" ry="11" fill="#3B2E26" opacity="0.12"/>
+
+  <!-- Layer 1: Iconic Lightning-Bolt Tail -->
+  <g id="tail">
+    <path d="M156 188 L182 172 L176 164 L202 148 L196 138 L228 116 L216 84 L180 112 L186 122 L164 140 L170 148 L150 172 Z" fill="#FFD83D" class="outline"/>
+    <path d="M150 172 L170 148 L182 172 L156 188 Z" fill="#8B4513" class="outline-thin"/>
+  </g>
+
+  <!-- Layer 2: Body + Feet -->
+  <g id="body">
+    <!-- Feet -->
+    <ellipse cx="90" cy="215" rx="18" ry="10" fill="#FFD83D" class="outline"/>
+    <path d="M84 213 L84 220 M92 213 L92 220" stroke="#3B2E26" stroke-width="2.8" stroke-linecap="round"/>
+    <ellipse cx="150" cy="215" rx="18" ry="10" fill="#FFD83D" class="outline"/>
+    <path d="M148 213 L148 220 M156 213 L156 220" stroke="#3B2E26" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Torso -->
+    <path d="M72 148 C62 188, 72 216, 120 216 C168 216, 178 188, 168 148 Z" fill="#FFD83D" class="outline"/>
+    <!-- Soft belly highlight -->
+    <ellipse cx="120" cy="186" rx="28" ry="22" fill="#FFE87A" opacity="0.72"/>
+    <!-- Brown back stripes peeking on sides -->
+    <path d="M70 176 L82 174 M70 190 L80 188 M170 176 L158 174 M170 190 L160 188" stroke="#8B4513" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Layer 3: Left Arm -->
+  <g id="arm_left">
+    <path d="M74 164 C56 176, 60 194, 82 190" fill="none" stroke="#FFD83D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M74 164 C56 176, 60 194, 82 190" fill="none" class="outline"/>
+  </g>
+
+  <!-- Layer 4: Right Arm -->
+  <g id="arm_right">
+    <path d="M166 164 C184 176, 180 194, 158 190" fill="none" stroke="#FFD83D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M166 164 C184 176, 180 194, 158 190" fill="none" class="outline"/>
+  </g>
+
+  <!-- Layer 5: Left Ear (Long with Black Tip) -->
+  <g id="ear_left">
+    <path d="M84 80 Q56 50 34 10 Q74 28 104 66 Z" fill="#FFD83D"/>
+    <path d="M50.2 36.8 Q41.8 24.0 34 10 Q48.0 16.4 60.8 25.0 Q55.0 32.4 50.2 36.8 Z" fill="#1E242B"/>
+    <path d="M84 80 Q56 50 34 10 Q74 28 104 66 Z" fill="none" class="outline"/>
+  </g>
+
+  <!-- Layer 6: Right Ear (Long with Black Tip) -->
+  <g id="ear_right">
+    <path d="M142 66 Q176 36 216 26 Q198 62 162 86 Z" fill="#FFD83D"/>
+    <path d="M188.8 35.4 Q202.0 29.6 216 26 Q209.8 38.6 201.2 49.8 Q194.4 43.6 188.8 35.4 Z" fill="#1E242B"/>
+    <path d="M142 66 Q176 36 216 26 Q198 62 162 86 Z" fill="none" class="outline"/>
+  </g>
+
+  <!-- Layer 7: Head -->
+  <g id="head">
+    <path d="M120 54 C156 54, 178 78, 180 108 C182 136, 160 156, 120 156 C80 156, 58 136, 60 108 C62 78, 84 54, 120 54 Z" fill="#FFD83D" class="outline"/>
+    <ellipse cx="112" cy="72" rx="26" ry="9.5" fill="#FFE87A" opacity="0.65"/>
+  </g>
+
+  <!-- Layer 8: Face (Eyes, Nose, Mouth, Red Electric Cheeks) -->
+  <g id="face_eyes_mouth">
+    <!-- Red Electric Cheeks -->
+    <circle cx="77" cy="121" r="14" fill="#EF4444" stroke="#3B2E26" stroke-width="3"/>
+    <circle cx="73" cy="117" r="4" fill="#FCA5A5" opacity="0.72"/>
+    <circle cx="163" cy="121" r="14" fill="#EF4444" stroke="#3B2E26" stroke-width="3"/>
+    <circle cx="159" cy="117" r="4" fill="#FCA5A5" opacity="0.72"/>
+    <!-- Bright glossy eyes -->
+    <g id="eyes">
+      <circle cx="94" cy="99" r="10.5" fill="#1E242B"/>
+      <circle cx="97.5" cy="95" r="4" fill="#FFFFFF"/>
+      <circle cx="90.5" cy="103" r="1.8" fill="#FFFFFF"/>
+      <circle cx="146" cy="99" r="10.5" fill="#1E242B"/>
+      <circle cx="142.5" cy="95" r="4" fill="#FFFFFF"/>
+      <circle cx="149.5" cy="103" r="1.8" fill="#FFFFFF"/>
+    </g>
+    <!-- Cute tiny nose -->
+    <path d="M116 110 L124 110 L120 115 Z" fill="#1E242B"/>
+    <!-- Classic happy Pikachu smile -->
+    <path d="M104 123 Q112 131 120 122 Q128 131 136 123" fill="none" stroke="#3B2E26" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

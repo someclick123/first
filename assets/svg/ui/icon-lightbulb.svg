@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Gợi ý nhẹ nhàng">
+  <!-- Soft warm rays -->
+  <g stroke="#D97706" stroke-width="3.4" stroke-linecap="round">
+    <line x1="32" y1="5" x2="32" y2="10"/>
+    <line x1="12" y1="14" x2="16" y2="18"/>
+    <line x1="52" y1="14" x2="48" y2="18"/>
+    <line x1="7" y1="30" x2="12" y2="30"/>
+    <line x1="52" y1="30" x2="57" y2="30"/>
+  </g>
+  <!-- Bulb glass -->
+  <path d="M32 13 C22.6 13, 15.5 20.2, 15.5 29.2 C15.5 34.8, 18.4 39.6, 22.8 42.4 C23.8 43.1, 24.4 44.2, 24.6 45.4 L25 48 L39 48 L39.4 45.4 C39.6 44.2, 40.2 43.1, 41.2 42.4 C45.6 39.6, 48.5 34.8, 48.5 29.2 C48.5 20.2, 41.4 13, 32 13 Z" fill="#FBBF24" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Warm inner glow highlight -->
+  <path d="M23 23.5 C24.6 20.2, 27.6 18.4, 31 18.2" fill="none" stroke="#FEF3C7" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Cute smiling filament -->
+  <path d="M27.5 35 C28.5 31, 35.5 31, 36.5 35 M32 33 L32 45" fill="none" stroke="#B45309" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Rounded base -->
+  <rect x="25" y="48" width="14" height="6.5" rx="3" fill="#CBD5E1" stroke="#4A3B32" stroke-width="3"/>
+  <path d="M27.5 55.5 C28.5 58.2, 35.5 58.2, 36.5 55.5" fill="#64748B" stroke="#4A3B32" stroke-width="2.8" stroke-linecap="round"/>
+</svg>
