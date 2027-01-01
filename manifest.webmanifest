@@ -1,0 +1,20 @@
+{
+  "name": "Bé Học Lớp 1 — Học Vui Cùng Pikachu",
+  "short_name": "Bé Học Lớp 1",
+  "description": "Game học tập nâng cao trình độ lớp 1 Việt Nam (Toán, Tiếng Việt, Tiếng Anh) hỗ trợ cảm ứng trên iPad và điện thoại.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFDF7",
+  "theme_color": "#1D6FA5",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./assets/svg/ui/icon-star.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 76" width="180" height="76" role="img" aria-label="Đĩa gốm đựng bánh">
+  <!-- Soft table contact shadow -->
+  <ellipse cx="90" cy="64" rx="74" ry="8" fill="#4A3B32" opacity="0.14"/>
+
+  <!-- Ceramic plate base foot -->
+  <path d="M42 52 C46 62, 134 62, 138 52 Z" fill="#DCE8F2" stroke="#4A3B32" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Main rounded ceramic plate rim -->
+  <ellipse cx="90" cy="38" rx="82" ry="26" fill="#FFFFFF" stroke="#4A3B32" stroke-width="3.8"/>
+
+  <!-- Warm Vietnamese ceramic blue inner ring -->
+  <ellipse cx="90" cy="38" rx="68" ry="19" fill="#FFFDF7" stroke="#6B9AC4" stroke-width="3.2"/>
+
+  <!-- Inner flat surface soft shadow -->
+  <ellipse cx="90" cy="40" rx="54" ry="13" fill="#F2F7FB"/>
+
+  <!-- Ceramic glossy highlight -->
+  <path d="M26 30 C34 22, 54 17, 74 16" fill="none" stroke="#E0F2FE" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

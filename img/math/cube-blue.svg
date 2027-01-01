@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Khối gỗ xanh dương">
+  <!-- Soft contact shadow -->
+  <ellipse cx="40" cy="72" rx="26" ry="5" fill="#4A3B32" opacity="0.14"/>
+
+  <!-- Top face (bright blue) -->
+  <path d="M40 10 L66 22 L40 34 L14 22 Z" fill="#5BA8DC" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Left front face (primary blue) -->
+  <path d="M14 22 L40 34 L40 68 L14 56 Z" fill="#1D6FA5" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Right side face (deeper blue) -->
+  <path d="M40 34 L66 22 L66 56 L40 68 Z" fill="#155784" stroke="#4A3B32" stroke-width="3.4" stroke-linejoin="round"/>
+
+  <!-- Subtle light highlight on top edge -->
+  <path d="M22 22 L40 14 L56 21" fill="none" stroke="#E0F2FE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+
+  <!-- Subtle geometric diamond inset on front-left face (non-color distinction vs yellow cube) -->
+  <rect x="22" y="38" width="10" height="10" rx="2" transform="skewY(25)" fill="#E0F2FE" opacity="0.35"/>
+</svg>

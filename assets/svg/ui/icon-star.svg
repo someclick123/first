@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ngôi sao thưởng">
+  <!-- Soft golden star with rounded tips -->
+  <path d="M32 6.5 C33.8 6.5, 35.4 7.5, 36.2 9.1 L42.1 20.8 L55.0 22.7 C56.8 23.0, 58.2 24.2, 58.6 25.9 C59.0 27.6, 58.4 29.4, 57.1 30.6 L47.7 39.7 L49.9 52.6 C50.2 54.4, 49.5 56.2, 48.0 57.2 C46.6 58.2, 44.7 58.4, 43.1 57.5 L32 51.6 L20.9 57.5 C19.3 58.4, 17.4 58.2, 16.0 57.2 C14.5 56.2, 13.8 54.4, 14.1 52.6 L16.3 39.7 L6.9 30.6 C5.6 29.4, 5.0 27.6, 5.4 25.9 C5.8 24.2, 7.2 23.0, 9.0 22.7 L21.9 20.8 L27.8 9.1 C28.6 7.5, 30.2 6.5, 32 6.5 Z" fill="#FBBF24" stroke="#4A3B32" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Soft lower warm shading -->
+  <path d="M48 39.5 L49.6 51.8 C49.8 53.6, 48.4 55.2, 46.5 55.4 L32 48.2 L17.5 55.4 C15.8 55.2, 14.4 53.6, 14.6 51.8 L16.5 41.0 C22.5 44.5, 39.5 44.5, 48 39.5 Z" fill="#E69B0D" opacity="0.35"/>
+  <!-- Picture-book highlight -->
+  <path d="M29 14 L24.5 23 C24 24, 23 24.6, 22 24.8 L13.5 26" fill="none" stroke="#FEF3C7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

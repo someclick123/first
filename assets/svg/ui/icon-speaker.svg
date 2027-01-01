@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Loa nghe lại">
+  <!-- High-contrast white speaker body for primary blue button -->
+  <path d="M12 24 C12 21.8, 13.8 20, 16 20 L23.5 20 L36 11.4 C38 10.0, 41 11.4, 41 13.9 L41 50.1 C41 52.6, 38 54.0, 36 52.6 L23.5 44 L16 44 C13.8 44, 12 42.2, 12 40 Z" fill="#FFFFFF"/>
+  <!-- Crisp white sound waves -->
+  <path d="M47 23.5 C51.2 27.3, 51.2 36.7, 47 40.5" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M53 16.5 C60 23.5, 60 40.5, 53 47.5" fill="none" stroke="#DBEAFE" stroke-width="4.4" stroke-linecap="round"/>
+</svg>

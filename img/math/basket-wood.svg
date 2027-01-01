@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120" role="img" aria-label="Giỏ mây gỗ">
+  <!-- Soft contact shadow -->
+  <ellipse cx="90" cy="110" rx="64" ry="8" fill="#4A3B32" opacity="0.14"/>
+
+  <!-- Inside dark warm opening of basket -->
+  <ellipse cx="90" cy="36" rx="72" ry="15" fill="#9A622B" stroke="#4A3B32" stroke-width="3.6"/>
+
+  <!-- Basket tapered woven body -->
+  <path d="M20 40 L34 98 C36 105, 58 110, 90 110 C122 110, 144 105, 146 98 L160 40 Z" fill="#D99B52" stroke="#4A3B32" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Subtle bottom shading -->
+  <path d="M32 86 L34 98 C36 105, 58 110, 90 110 C122 110, 144 105, 146 98 L148 86 C132 95, 48 95, 32 86 Z" fill="#B27433" opacity="0.35"/>
+
+  <!-- Gentle Vietnamese rattan weave pattern -->
+  <g stroke="#9E652A" stroke-width="2.6" stroke-linecap="round" opacity="0.72" fill="none">
+    <path d="M27 58 Q90 68 153 58"/>
+    <path d="M31 76 Q90 86 149 76"/>
+    <path d="M36 93 Q90 101 144 93"/>
+    <path d="M52 46 L58 104"/>
+    <path d="M76 49 L78 108"/>
+    <path d="M104 49 L102 108"/>
+    <path d="M128 46 L122 104"/>
+  </g>
+
+  <!-- Thick rounded braided top rim -->
+  <rect x="14" y="28" width="152" height="18" rx="9" fill="#EBBF82" stroke="#4A3B32" stroke-width="3.8"/>
+  <!-- Soft woven braid notches on rim -->
+  <g stroke="#B27433" stroke-width="2.6" stroke-linecap="round">
+    <line x1="36" y1="31" x2="42" y2="43"/>
+    <line x1="58" y1="31" x2="64" y2="43"/>
+    <line x1="80" y1="31" x2="86" y2="43"/>
+    <line x1="102" y1="31" x2="108" y2="43"/>
+    <line x1="124" y1="31" x2="130" y2="43"/>
+    <line x1="146" y1="31" x2="152" y2="43"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Bánh ngọt dâu tây">
+  <!-- Soft contact shadow -->
+  <ellipse cx="48" cy="86" rx="26" ry="5.5" fill="#4A3B32" opacity="0.14"/>
+
+  <!-- Fluted cupcake liner -->
+  <path d="M22 52 L28 81 C29 84, 34 86, 48 86 C62 86, 67 84, 68 81 L74 52 Z" fill="#F2B872" stroke="#4A3B32" stroke-width="3.6" stroke-linejoin="round"/>
+  <!-- Liner pleats -->
+  <g stroke="#B87735" stroke-width="2.6" stroke-linecap="round">
+    <line x1="34" y1="56" x2="36" y2="82"/>
+    <line x1="48" y1="56" x2="48" y2="83"/>
+    <line x1="62" y1="56" x2="60" y2="82"/>
+  </g>
+
+  <!-- Fluffy pink strawberry frosting swirl -->
+  <path d="M18 52 C14 44, 21 36, 29 36 C28 28, 37 22, 48 22 C59 22, 68 28, 67 36 C75 36, 82 44, 78 52 C75 56, 67 56, 61 54 C57 57, 39 57, 35 54 C29 56, 21 56, 18 52 Z" fill="#F9B4C6" stroke="#4A3B32" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Cream frosting highlight wave -->
+  <path d="M28 45 Q48 52 68 45" fill="none" stroke="#FFF4F7" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Cute colorful sprinkles -->
+  <g stroke-width="3" stroke-linecap="round">
+    <line x1="29" y1="41" x2="33" y2="39" stroke="#FBBF24"/>
+    <line x1="63" y1="39" x2="67" y2="41" stroke="#1D6FA5"/>
+    <line x1="56" y1="48" x2="60" y2="47" stroke="#18794E"/>
+  </g>
+
+  <!-- Plump red strawberry topper -->
+  <path d="M48 11 C41 11, 37 17, 40 24 C42 29, 46 31, 48 31 C50 31, 54 29, 56 24 C59 17, 55 11, 48 11 Z" fill="#E05252" stroke="#4A3B32" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Tiny strawberry seeds -->
+  <circle cx="45" cy="19" r="1.2" fill="#FEF3C7"/>
+  <circle cx="51" cy="19" r="1.2" fill="#FEF3C7"/>
+  <circle cx="48" cy="24" r="1.2" fill="#FEF3C7"/>
+  <!-- Fresh green leafy cap -->
+  <path d="M41 13 Q48 17 55 13 Q51 8 48 10 Q45 8 41 13 Z" fill="#2E9E6B" stroke="#4A3B32" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
